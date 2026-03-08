@@ -1,0 +1,16 @@
+/* Guide 01 — Understanding Your C-PTSD | Deep Blue */
+:root {
+  --primary: #1B3A5C;
+  --primary-dark: #0F2440;
+  --accent: #E8EFF6;
+  --white: #FFFFFF;
+  --text: #2D2D2D;
+  --text-light: #6B7280;
+  --border: #D1D5DB;
+  --info: #4A7FB5;
+  --warning: #D4A017;
+  --success: #2E7D32;
+  --danger: #C0392B;
+  --bg: #F5F7FA;
+  --hover-bg: #DCE4EF;
+}

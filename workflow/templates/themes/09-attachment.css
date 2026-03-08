@@ -1,0 +1,16 @@
+/* Guide 09 — Attachment & Relationships | Rose */
+:root {
+  --primary: #C4535B;
+  --primary-dark: #A03A42;
+  --accent: #FDE8EA;
+  --white: #FFFFFF;
+  --text: #2D2D2D;
+  --text-light: #6B7280;
+  --border: #D1D5DB;
+  --info: #4A7FB5;
+  --warning: #D4A017;
+  --success: #2E7D32;
+  --danger: #C0392B;
+  --bg: #FDF5F6;
+  --hover-bg: #F5C4C8;
+}

@@ -1,0 +1,16 @@
+/* Guide 03 — Inner Child & Reparenting | Warm Amber */
+:root {
+  --primary: #B8860B;
+  --primary-dark: #8B6508;
+  --accent: #FFF8E1;
+  --white: #FFFFFF;
+  --text: #2D2D2D;
+  --text-light: #6B7280;
+  --border: #D1D5DB;
+  --info: #4A7FB5;
+  --warning: #D4A017;
+  --success: #2E7D32;
+  --danger: #C0392B;
+  --bg: #FFFDF5;
+  --hover-bg: #F5E6B8;
+}

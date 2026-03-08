@@ -1,0 +1,20 @@
+# User content (private/confidential)
+user_content/context/
+user_content/guides/
+user_content/archive/
+
+# Keep directory structure
+!user_content/context/.gitkeep
+!user_content/guides/.gitkeep
+!user_content/archive/.gitkeep
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code local settings
+.claude/settings.local.json
